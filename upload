@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial upload of site from Bluehost"
+git branch -M main
+git remote add origin https://github.com/alexcherp/my-website.git
+git push -u origin main
